@@ -1,4 +1,4 @@
-# 산들 · Sandeul
+# 산들
 
 [![산들 바로가기](docs/assets/open.svg)](https://ariaworks.github.io/sandeul/)
 

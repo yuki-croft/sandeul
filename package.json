@@ -1,0 +1,40 @@
+{
+  "name": "sandeul",
+  "version": "1.0.0",
+  "private": true,
+  "description": "보유 재료와 분위기에 맞춰 칵테일과 안주를 추천하는 웹 앱",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.js",
+    "preview": "npm run build && npm start",
+    "build:pages": "tsc --noEmit && vite build --mode pages && vite build --config vite_worker.config.ts && node scripts/finish-pages.js && node --test tests/pages-test.js",
+    "preview:pages": "vite preview --mode pages",
+    "test": "node --test tests/paths-test.js tests/api-test.js tests/browser-test.js tests/repository-test.js",
+    "typecheck": "tsc --noEmit",
+    "db:reset": "node server/reset.js"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "sql.js": "^1.12.0",
+    "typescript": "6.0.3",
+    "vite": "8.3.8"
+  },
+  "imports": {
+    "#platform": {
+      "browser": "./browser/platform.js",
+      "default": "./server/platform/node.js"
+    }
+  }
+}

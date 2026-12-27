@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" role="img" aria-labelledby="title">
+  <title id="title">산들 바로가기</title>
+  <rect x="0.5" y="0.5" width="219" height="47" rx="12" fill="#1457C9" stroke="#528CF2"/>
+  <path d="M22 16v16l13-8z" fill="white"/>
+  <text x="123" y="30" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="16" font-weight="700">산들 바로가기</text>
+</svg>

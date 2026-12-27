@@ -1,0 +1,26 @@
+node_modules/
+dist/
+data/
+*.log
+dist-pages/
+
+# Local configuration, credentials and database snapshots
+.env
+.env.*
+.npmrc
+*.secret
+*.key
+*.pem
+*.p12
+*.pfx
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.dump
+*.zip
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

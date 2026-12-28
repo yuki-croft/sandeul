@@ -1,6 +1,6 @@
 # 산들
 
-[![산들 바로가기](docs/assets/open.svg)](https://ariaworks.github.io/sandeul/)
+[![산들 바로가기](docs/assets/open.svg)](https://yuki-croft.github.io/sandeul/)
 
 **집에 있는 재료로 지금 만들 수 있는 칵테일을 찾는 웹 앱**
 

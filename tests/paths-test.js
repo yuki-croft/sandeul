@@ -16,7 +16,7 @@ test('문서 링크와 패키지 이름이 저장소 경로와 일치한다', ()
   assert.equal(lock.name, name)
   assert.equal(lock.packages[''].name, name)
   const readme = read('README.md')
-  assert.ok(readme.includes('](https://ariaworks.github.io/' + name + '/)'))
+  assert.ok(readme.includes('](https://yuki-croft.github.io/' + name + '/)'))
   for (const [, target] of readme.matchAll(/\]\(([^)]+)\)/g)) {
     if (!/^https?:/.test(target)) assert.ok(files.has(target), target)
   }
